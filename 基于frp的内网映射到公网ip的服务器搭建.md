@@ -73,7 +73,7 @@ bind_addr= 0.0.0.0
 
 ```
 [common]
-server_addr = 134.175.100.101			#远程的公网主机ip
+server_addr = xxx.xxx.xxx.xxx			#远程的公网主机ip
 server_port = 7000						
 auth_token=123		
 
