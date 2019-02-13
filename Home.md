@@ -3,6 +3,8 @@
 1.开发环境安装配置
 
 2.web技术
-springmvc,mybatis
+
+Java：springmvc,mybatis
+python：flask
 
 3.小游戏技术
